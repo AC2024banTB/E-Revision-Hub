@@ -1,0 +1,10 @@
+rules_version = '2';
+service cloud.firestore {
+ match /databases/{database}/documents {
+  match /users/{uid}/{collection}/{record} {
+   allow read: if request.auth != null && request.auth.uid == uid && collection in ['gcseRecords', 'year13Records'];
+   allow create, update: if request.auth != null && request.auth.uid == uid && collection in ['gcseRecords', 'year13Records'] && request.resource.data.keys().hasOnly(['key','value']) && request.resource.data.key is string;
+   allow delete: if false;
+  }
+ }
+}
