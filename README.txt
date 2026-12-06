@@ -1,0 +1,1 @@
+Year 13 2027 — separate app. Create a NEW GitHub repository, extract and upload all files to root, enable Pages. Do not replace GCSE files. Progress stored locally; export/import manually. Original starter questions, not official papers. Geography options and case studies unconfirmed; BTEC internal assessment prompts are practice only.
